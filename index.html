@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Tax Predictor Dashboard</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to content</a>
+
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="brand-box">
+        <div class="logo-box">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="10" y="10" width="44" height="44" rx="12" fill="none" stroke="currentColor" stroke-width="4"></rect>
+            <path d="M21 24h22M32 24v18M24 42h16" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <div>
+          <h1>Tax Predictor</h1>
+          <p>Professional Dashboard</p>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#overview">Overview</a>
+        <a href="#rules">Tax Rules</a>
+        <a href="#slabs">Tax Slabs</a>
+        <a href="#regimes">Regime Details</a>
+        <a href="#invoiceSection">Invoice</a>
+      </nav>
+
+      <div class="side-card">
+        <span class="small-label">Financial Year</span>
+        <h3>FY 2025-26</h3>
+        <p>AY 2026-27 reference dashboard</p>
+      </div>
+    </aside>
+
+    <div class="content-wrap">
+      <header class="topbar">
+        <div>
+          <p class="topbar-label">Professional Income Tax Utility</p>
+          <h2>Salary Tax Planning Dashboard</h2>
+        </div>
+
+        <div class="topbar-actions">
+          <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+          <button type="button" class="primary-btn" id="openPredictorBtn">Tax Predictor</button>
+        </div>
+      </header>
+
+      <main id="mainContent" class="main-content">
+        <section class="hero-section" id="overview">
+          <div class="hero-card">
+            <span class="badge">Tax Estimation System</span>
+            <h3>Calculate tax, compare regimes, and generate a professional invoice instantly.</h3>
+            <p>
+              This dashboard includes tax rules, old and new tax slabs, regime details,
+              and a smart tax predictor form for salary-based tax estimation.
+            </p>
+            <button type="button" class="primary-btn" id="heroPredictorBtn">Open Tax Predictor</button>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="small-label">New Regime Standard Deduction</span>
+              <h4>₹75,000</h4>
+            </div>
+            <div class="stat-card">
+              <span class="small-label">Old Regime Standard Deduction</span>
+              <h4>₹50,000</h4>
+            </div>
+            <div class="stat-card">
+              <span class="small-label">New Regime 87A Rebate</span>
+              <h4>₹60,000</h4>
+            </div>
+          </div>
+        </section>
+
+        <section class="grid-two">
+          <article class="panel" id="rules">
+            <div class="panel-head">
+              <p class="section-label">Tax Rules</p>
+              <h3>Important Rules for Salaried Employees</h3>
+            </div>
+            <ul class="info-list">
+              <li>Standard deduction is available under both regimes, but the amount differs.</li>
+              <li>The new regime is generally simpler and allows fewer deductions.</li>
+              <li>The old regime allows deductions like 80C, 80D, HRA, and other eligible deductions.</li>
+              <li>Health and education cess is usually added at 4% on income tax.</li>
+              <li>Professional tax deduction benefit is generally considered under the old regime and not under the new regime in practice.</li>
+              <li>This project is designed for educational and demonstration purposes.</li>
+            </ul>
+          </article>
+
+          <article class="panel" id="slabs">
+            <div class="panel-head">
+              <p class="section-label">Tax Slabs</p>
+              <h3>Current Slab Structure</h3>
+            </div>
+
+            <div class="table-block">
+              <h4>New Regime Slabs</h4>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Income Range</th>
+                      <th>Tax Rate</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Up to ₹4,00,000</td><td>Nil</td></tr>
+                    <tr><td>₹4,00,001 - ₹8,00,000</td><td>5%</td></tr>
+                    <tr><td>₹8,00,001 - ₹12,00,000</td><td>10%</td></tr>
+                    <tr><td>₹12,00,001 - ₹16,00,000</td><td>15%</td></tr>
+                    <tr><td>₹16,00,001 - ₹20,00,000</td><td>20%</td></tr>
+                    <tr><td>₹20,00,001 - ₹24,00,000</td><td>25%</td></tr>
+                    <tr><td>Above ₹24,00,000</td><td>30%</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="table-block">
+              <h4>Old Regime Slabs</h4>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Income Range</th>
+                      <th>Tax Rate</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Up to ₹2,50,000</td><td>Nil</td></tr>
+                    <tr><td>₹2,50,001 - ₹5,00,000</td><td>5%</td></tr>
+                    <tr><td>₹5,00,001 - ₹10,00,000</td><td>20%</td></tr>
+                    <tr><td>Above ₹10,00,000</td><td>30%</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="panel" id="regimes">
+          <div class="panel-head">
+            <p class="section-label">Regime Details</p>
+            <h3>Old Regime vs New Regime</h3>
+          </div>
+
+          <div class="regime-grid">
+            <div class="regime-card">
+              <h4>Old Regime</h4>
+              <ul class="info-list">
+                <li>Suitable for taxpayers who claim multiple exemptions and deductions.</li>
+                <li>Standard deduction used in this project is ₹50,000.</li>
+                <li>80C, 80D, HRA, and other deductions are considered in the form.</li>
+                <li>87A rebate may apply up to ₹5 lakh taxable income.</li>
+              </ul>
+            </div>
+
+            <div class="regime-card">
+              <h4>New Regime</h4>
+              <ul class="info-list">
+                <li>Suitable for taxpayers who prefer simpler tax calculation.</li>
+                <li>Standard deduction used in this project is ₹75,000.</li>
+                <li>87A rebate may reduce tax to zero up to ₹12 lakh taxable income.</li>
+                <li>Most common deductions are not considered here under new regime rules.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" id="invoiceSection">
+          <div class="panel-head">
+            <p class="section-label">Generated Invoice</p>
+            <h3>Professional Tax Invoice Preview</h3>
+          </div>
+
+          <div id="invoicePreview" class="invoice-preview empty-preview">
+            <h4>No invoice generated</h4>
+            <p>Click the Tax Predictor button, fill the form, and generate the invoice.</p>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="predictorModal" aria-hidden="true">
+    <div class="modal-overlay" id="modalOverlay"></div>
+
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+      <div class="modal-header">
+        <div>
+          <p class="section-label">Tax Predictor Form</p>
+          <h3 id="formTitle">Enter Taxpayer Details</h3>
+        </div>
+        <button type="button" class="icon-btn" id="closeModalBtn" aria-label="Close modal">✕</button>
+      </div>
+
+      <form id="taxForm" class="tax-form">
+        <div class="form-section">
+          <h4>Personal Details</h4>
+          <div class="form-grid">
+            <div class="field">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" required>
+            </div>
+            <div class="field">
+              <label for="panNumber">PAN Number</label>
+              <input type="text" id="panNumber" placeholder="ABCDE1234F" required>
+            </div>
+            <div class="field">
+              <label for="age">Age</label>
+              <input type="number" id="age" min="18" required>
+            </div>
+            <div class="field">
+              <label for="city">City</label>
+              <input type="text" id="city" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h4>Professional Details</h4>
+          <div class="form-grid">
+            <div class="field">
+              <label for="companyName">Company Name</label>
+              <input type="text" id="companyName" required>
+            </div>
+            <div class="field">
+              <label for="employeeId">Employee ID</label>
+              <input type="text" id="employeeId" required>
+            </div>
+            <div class="field">
+              <label for="designation">Designation</label>
+              <input type="text" id="designation" required>
+            </div>
+            <div class="field">
+              <label for="financialYear">Financial Year</label>
+              <input type="text" id="financialYear" value="2025-26" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h4>Salary and Deduction Details</h4>
+          <div class="form-grid">
+            <div class="field">
+              <label for="annualSalary">Annual Salary (₹)</label>
+              <input type="number" id="annualSalary" min="0" required>
+            </div>
+            <div class="field">
+              <label for="otherIncome">Other Income (₹)</label>
+              <input type="number" id="otherIncome" min="0" value="0">
+            </div>
+            <div class="field">
+              <label for="professionalTax">Professional Tax Paid (₹)</label>
+              <input type="number" id="professionalTax" min="0" value="0">
+            </div>
+            <div class="field">
+              <label for="section80C">Section 80C (₹)</label>
+              <input type="number" id="section80C" min="0" value="0">
+            </div>
+            <div class="field">
+              <label for="section80D">Section 80D (₹)</label>
+              <input type="number" id="section80D" min="0" value="0">
+            </div>
+            <div class="field">
+              <label for="hraExemption">HRA Exemption (₹)</label>
+              <input type="number" id="hraExemption" min="0" value="0">
+            </div>
+            <div class="field">
+              <label for="otherDeductions">Other Deductions (₹)</label>
+              <input type="number" id="otherDeductions" min="0" value="0">
+            </div>
+            <div class="field">
+              <label for="regime">Regime</label>
+              <select id="regime" required>
+                <option value="new">New Regime</option>
+                <option value="old">Old Regime</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" class="secondary-btn" id="resetBtn">Reset</button>
+          <button type="submit" class="primary-btn">Generate Invoice</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
